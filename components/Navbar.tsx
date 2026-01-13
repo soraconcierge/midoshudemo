@@ -31,7 +31,7 @@ const Navbar: React.FC = () => {
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
           <Cpu className="text-sky-400 w-6 h-6 group-hover:rotate-90 transition-transform duration-500" />
-          <span className="text-xl font-bold tracking-widest uppercase">ミドシーコイン</span>
+          <span className="text-xl font-bold tracking-widest uppercase">ミドシー</span>
         </div>
 
         <div className="hidden md:flex items-center gap-10">

@@ -10,7 +10,7 @@ export const getGeminiResponse = async (prompt: string, onChunk: (text: string) 
       model: 'gemini-3-flash-preview',
       contents: prompt,
       config: {
-        systemInstruction: "あなたはミドシーコインという次世代サービスの公式アシスタントです。親切で、洗練された口調で回答してください。日本語で対応してください。",
+        systemInstruction: "あなたはミドシーという次世代サービスの公式アシスタントです。親切で、洗練された口調で回答してください。日本語で対応してください。",
         temperature: 0.7,
       }
     });

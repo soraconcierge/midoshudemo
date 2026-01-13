@@ -10,7 +10,7 @@ const Hero: React.FC = () => {
           <span className="text-sky-400">新しいスタンダード</span>を。
         </h1>
         <p className="text-slate-400 text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
-          ミドシーコインは、最先端のブロックチェーンとAI技術を融合し、<br className="hidden md:block" />
+          ミドシーは、最先端のブロックチェーンとAI技術を融合し、<br className="hidden md:block" />
           新しい経済圏の創出を支援する次世代のプラットフォームです。
         </p>
       </div>

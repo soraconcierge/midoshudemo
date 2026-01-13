@@ -3,7 +3,7 @@ import React from 'react';
 
 const Company: React.FC = () => {
   const info = [
-    { label: "サービス名", value: "ミドシーコイン (MIDSEA COIN)" },
+    { label: "サービス名", value: "ミドシー (MIDSEA)" },
     { label: "運営会社", value: "株式会社ミドシー" },
     { label: "設立", value: "2024年4月1日" },
     { label: "代表者", value: "代表取締役　佐藤 誠" },
@@ -24,7 +24,7 @@ const Company: React.FC = () => {
             <h3 className="text-xl font-bold mb-6 text-sky-400">Mission</h3>
             <p className="text-slate-300 leading-relaxed text-lg">
               「価値の循環を滑らかにし、世界をより自由に繋ぐ」<br /><br />
-              私たちはミドシーコインを通じて、誰もが公平かつ安全に価値を交換できるインフラを構築します。
+              私たちはミドシーを通じて、誰もが公平かつ安全に価値を交換できるインフラを構築します。
             </p>
           </div>
           <div>
