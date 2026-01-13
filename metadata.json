@@ -1,0 +1,8 @@
+{
+  "name": "ミドシーコイン ランディングページ",
+  "description": "ミドシーコインの公式ウェブサイト。最先端のテクノロジーと信頼性を融合させた次世代のサービスをご案内します。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
